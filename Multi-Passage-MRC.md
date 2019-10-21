@@ -14,6 +14,9 @@
 | 2018 | Denoising Distantly Supervised Open-Domain Question Answering |  |  | IR |  |
 | 2019 | Multi-Step Retriever-Reader Interaction For Scalable Open-Domain QA |  |  | Iteratively Interact |  |
 | 2019 | HAS-QA: Hierarchical Answer Spans Model for Open-domain Question Answering |  |  |  |  |
+| 2019 | Token-level Dynamic Self-Attention Network for Multi-Passage Reading Comprehension |  |  | model? | [paper](https://www.aclweb.org/anthology/P19-1218/) |
+| 2019 | Retrieve, Read, Rerank: Towards End-to-End Multi-Document Reading Comprehension |  |  | model? | [paper](https://www.aclweb.org/anthology/P19-1221/) |
+| 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale |  |  | model? | [paper](https://www.aclweb.org/anthology/P19-1259/) |
 |  |  |  |  |  |  |
 
 
