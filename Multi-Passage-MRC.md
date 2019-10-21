@@ -21,7 +21,11 @@
 | 2019 | Explore, Propose, and Assemble: An Interpretable Model for Multi-Hop Reading Comprehension |  |  | model? | [paper](https://arxiv.org/pdf/1906.05210.pdf) |
 | 2019 | Multi-hop Reading Comprehension through Question Decomposition and Rescoring |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1613) |
 | 2019 | Exploiting Explicit Paths for Multi-hop Reading Comprehension |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1263) |
+| 2019 | Answering while Summarizing: Multi-task Learning for Multi-hop QA with Evidence Extraction |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1225/) |
+| 2019 | Multi-Hop Paragraph Retrieval for Open-Domain Question Answering |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1222/) |
+| 2019 | Revealing the Importance of Semantic Retrieval for Machine Reading at Scale |  |  |  | [paper](https://arxiv.org/pdf/1909.08041.pdf) |
 |  |  |  |  |  |  |
+
 
 
 
