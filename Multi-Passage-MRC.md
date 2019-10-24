@@ -5,7 +5,7 @@
 
 | Year | Title | Model| Datasets | Focus/Misc| Paper, Source Code |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 2019 | Token-level Dynamic Self-Attention Network for Multi-Passage Reading Comprehension |  |  | model? | [paper](https://www.aclweb.org/anthology/P19-1218/) |
+| 2019 | Token-level Dynamic Self-Attention Network for Multi-Passage Reading Comprehension | Dynamic Self-attention Network | SearchQA, Quasar-T, WikiHop |  | [paper](https://www.aclweb.org/anthology/P19-1218/) |
 | 2019 | Retrieve, Read, Rerank: Towards End-to-End Multi-Document Reading Comprehension |  |  | model? | [paper](https://www.aclweb.org/anthology/P19-1221/) |
 | 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale |  |  | model? | [paper](https://www.aclweb.org/anthology/P19-1259/) |
 | 2019 | Multi-hop reading comprehension across multiple documents by reasoning over heterogeneous graphs |  |  | model?  | [paper](https://www.aclweb.org/anthology/P19-1260) |
