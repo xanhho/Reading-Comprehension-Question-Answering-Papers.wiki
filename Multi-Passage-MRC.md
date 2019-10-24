@@ -10,7 +10,7 @@
 | 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale | CogQA (BERT + graph neural network) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1259/) |
 | 2019 | Multi-hop reading comprehension across multiple documents by reasoning over heterogeneous graphs | Heterogeneous Document Entity graph | Qangaroo Wikihop |  | [paper](https://www.aclweb.org/anthology/P19-1260) |
 | 2019 | Explore, Propose, and Assemble: An Interpretable Model for Multi-Hop Reading Comprehension | Explore-Propose-Assemble reader | WikiHop, MedHop |  | [paper](https://arxiv.org/pdf/1906.05210.pdf) |
-| 2019 | Multi-hop Reading Comprehension through Question Decomposition and Rescoring |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1613) |
+| 2019 | Multi-hop Reading Comprehension through Question Decomposition and Rescoring | DECOMPRC | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1613) |
 | 2019 | Exploiting Explicit Paths for Multi-hop Reading Comprehension |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1263) |
 | 2019 | Answering while Summarizing: Multi-task Learning for Multi-hop QA with Evidence Extraction |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1225/) |
 | 2019 | Multi-Hop Paragraph Retrieval for Open-Domain Question Answering |  |  |  | [paper](https://www.aclweb.org/anthology/P19-1222/) |
