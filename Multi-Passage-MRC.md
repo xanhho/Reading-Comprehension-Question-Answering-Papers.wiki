@@ -7,7 +7,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2019 | Token-level Dynamic Self-Attention Network for Multi-Passage Reading Comprehension | Dynamic Self-attention Network | SearchQA, Quasar-T, WikiHop |  | [paper](https://www.aclweb.org/anthology/P19-1218/) |
 | 2019 | Retrieve, Read, Rerank: Towards End-to-End Multi-Document Reading Comprehension | RE^3QA | TriviaQA, SQuAD |  | [paper](https://www.aclweb.org/anthology/P19-1221/) |
-| 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale | CogQA (BERT + graph neural network) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1259/) |
+| 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale | CogQA (BERT + graph neural network) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1259/), [code](https://github.com/THUDM/CogQA)|
 | 2019 | Multi-hop reading comprehension across multiple documents by reasoning over heterogeneous graphs | Heterogeneous Document Entity graph | Qangaroo Wikihop |  | [paper](https://www.aclweb.org/anthology/P19-1260) |
 | 2019 | Explore, Propose, and Assemble: An Interpretable Model for Multi-Hop Reading Comprehension | Explore-Propose-Assemble reader | WikiHop, MedHop |  | [paper](https://arxiv.org/pdf/1906.05210.pdf) |
 | 2019 | Multi-hop Reading Comprehension through Question Decomposition and Rescoring | DECOMPRC | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1613) |
