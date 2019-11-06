@@ -15,6 +15,9 @@
 | 2019 | Answering while Summarizing: Multi-task Learning for Multi-hop QA with Evidence Extraction | Query Focused Extractor | HotpotQA, FEVER |  | [paper](https://www.aclweb.org/anthology/P19-1225/) |
 | 2019 | Multi-Hop Paragraph Retrieval for Open-Domain Question Answering | MUPPET | HotpotQA, SquAD |  | [paper](https://www.aclweb.org/anthology/P19-1222/) |
 | 2019 | Revealing the Importance of Semantic Retrieval for Machine Reading at Scale |  | HotpotQA, FEVER |  | [paper](https://arxiv.org/pdf/1909.08041.pdf) |
+| 2019 | Dynamically Fused Graph Network for Multi-hop Reasoning | Dynamically Fused Graph Network (DFGN) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1617.pdf) |
+| 2019 | Answering Complex Open-domain Questions Through Iterative Query Generation | GOLDEN (Gold Entity) Retriever | HotpotQA |  | [paper](https://arxiv.org/pdf/1910.07000.pdf) |
+
 
 
 
