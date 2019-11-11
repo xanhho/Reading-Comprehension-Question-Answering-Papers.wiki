@@ -1,7 +1,6 @@
 ### Models - Multi-Passage Machine Reading Comprehension
 
-#### Noted
-- Multi-passage datasets:
+####  Multi-passage datasets:
  * ComplexWebQuestions - 2018
  * QAngaroo - 2018
    * WikiHop
@@ -10,7 +9,7 @@
  * RC-QED - 2019
 
 
-
+#### List of models/papers
 | Year | Title | Model| Datasets | Focus/Misc| Paper, Source Code |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2018 | Neural Models for Reasoning over Multiple Mentions using Coreference | Coref-GRU |  |  | [paper](https://www.aclweb.org/anthology/N18-2007.pdf) |
