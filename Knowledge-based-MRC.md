@@ -9,4 +9,4 @@
 | 2017 | World Knowledge for Reading Comprehension: Rare Entity Prediction with Hierarchical LSTMs Using External Descriptions |  |  | | [paper](https://www.aclweb.org/anthology/D17-1086) |
 | 2018 | Knowledgeable Reader: Enhancing Cloze-Style Reading Comprehension with External Commonsense Knowledge |  | | | [paper](https://www.aclweb.org/anthology/P18-1076) |
 | 2019 | Knowledge Based Machine Reading Comprehension |  |  | | [paper](https://arxiv.org/pdf/1809.04267.pdf) |
-| 2019 | Explicit Utilization of General Knowledge in Machine Reading Comprehension |   |  | | [paper](https://arxiv.org/pdf/1809.03449.pdf) |
+| 2019 | Explicit Utilization of General Knowledge in Machine Reading Comprehension | Knowledge Aided Reader (KAR)  | SQuAD 1.1 | | [paper](https://arxiv.org/pdf/1809.03449.pdf) |
