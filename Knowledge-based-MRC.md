@@ -11,3 +11,4 @@
 | 2019 | Knowledge Based Machine Reading Comprehension |  |  | | [paper](https://arxiv.org/pdf/1809.04267.pdf) |
 | 2019 | Explicit Utilization of General Knowledge in Machine Reading Comprehension | Knowledge Aided Reader (KAR)  | SQuAD 1.1 | | [paper](https://arxiv.org/pdf/1809.03449.pdf) |
 | 2019 | Enhancing Pre-Trained Language Representations with Rich Knowledge for Machine Reading Comprehension | KT-NET  | SQuAD 1.1 | | [paper](https://www.aclweb.org/anthology/P19-1226.pdf) |
+| 2019 | Machine Reading Comprehension Using Structural Knowledge Graph-aware Network | Structural Knowledge Graph-aware Network  | ReCoRD | | [paper](https://www.aclweb.org/anthology/D19-1602.pdf) |
