@@ -28,7 +28,7 @@
 | 2019 | Answering Complex Open-domain Questions Through Iterative Query Generation | GOLDEN (Gold Entity) Retriever | HotpotQA |  | [paper](https://arxiv.org/pdf/1910.07000.pdf), [code](https://github.com/qipeng/golden-retriever) |
 | 2019 | Multi-hop Reading Comprehension via Deep Reinforcement Learning based Document Traversal |  | QAngaroo |  | [paper](https://arxiv.org/pdf/1905.09438v1.pdf) |
 | 2019 | Compositional Questions Do Not Necessitate Multi-hop Reasoning |  | HotpotQA | Evaluation | [paper](https://www.aclweb.org/anthology/P19-1416.pdf), [code](https://github.com/shmsw25/single-hop-rc) |
-| 2019 | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents |  |  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
+| 2019 | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents | SAE | HotpotQA  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
 
 
 
