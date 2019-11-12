@@ -1,7 +1,7 @@
 ### Models - Multi-Passage Machine Reading Comprehension
 
 ####  Multi-passage datasets:
- * ComplexWebQuestions - 2018
+ * ComplexWebQuestions (CWebQ) - 2018
  * QAngaroo - 2018
    * WikiHop
    * MedHop
@@ -13,7 +13,7 @@
 | Year | Title | Model| Datasets | Focus/Misc| Paper, Source Code |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2018 | Neural Models for Reasoning over Multiple Mentions using Coreference | Coref-GRU |  |  | [paper](https://www.aclweb.org/anthology/N18-2007.pdf) |
-| 2018 | Exploring Graph-structured Passage Representation for Multi-hop Reading Comprehension with Graph Neural Networks |  | WikiHop + ComplexWebQuestions |  | [paper](https://arxiv.org/pdf/1809.02040v1.pdf) |
+| 2018 | Exploring Graph-structured Passage Representation for Multi-hop Reading Comprehension with Graph Neural Networks |  | WikiHop + CWebQ |  | [paper](https://arxiv.org/pdf/1809.02040v1.pdf) |
 | 2019 | Token-level Dynamic Self-Attention Network for Multi-Passage Reading Comprehension | Dynamic Self-attention Network | SearchQA, Quasar-T, WikiHop |  | [paper](https://www.aclweb.org/anthology/P19-1218/) |
 | 2019 | Retrieve, Read, Rerank: Towards End-to-End Multi-Document Reading Comprehension | RE^3QA | TriviaQA, SQuAD |  | [paper](https://www.aclweb.org/anthology/P19-1221/) |
 | 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale | CogQA (BERT + graph neural network) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1259/), [code](https://github.com/THUDM/CogQA)|
