@@ -18,7 +18,7 @@
 | 2019 | Retrieve, Read, Rerank: Towards End-to-End Multi-Document Reading Comprehension | RE^3QA | TriviaQA, SQuAD |  | [paper](https://www.aclweb.org/anthology/P19-1221/), [code](https://github.com/huminghao16/RE3QA) |
 | 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale | CogQA (BERT + graph neural network) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1259/), [code](https://github.com/THUDM/CogQA)|
 | 2019 | Multi-hop reading comprehension across multiple documents by reasoning over heterogeneous graphs | Heterogeneous Document Entity graph | Qangaroo Wikihop |  | [paper](https://www.aclweb.org/anthology/P19-1260) |
-| 2019 | Explore, Propose, and Assemble: An Interpretable Model for Multi-Hop Reading Comprehension | Explore-Propose-Assemble reader | WikiHop, MedHop |  | [paper](https://arxiv.org/pdf/1906.05210.pdf) |
+| 2019 | Explore, Propose, and Assemble: An Interpretable Model for Multi-Hop Reading Comprehension | Explore-Propose-Assemble reader | WikiHop, MedHop |  | [paper](https://arxiv.org/pdf/1906.05210.pdf), [code](https://github.com/jiangycTarheel/EPAr) |
 | 2019 | Multi-hop Reading Comprehension through Question Decomposition and Rescoring | DECOMPRC | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1613) |
 | 2019 | Exploiting Explicit Paths for Multi-hop Reading Comprehension | PathNet | WikiHop |  | [paper](https://www.aclweb.org/anthology/P19-1263) |
 | 2019 | Answering while Summarizing: Multi-task Learning for Multi-hop QA with Evidence Extraction | Query Focused Extractor | HotpotQA, FEVER |  | [paper](https://www.aclweb.org/anthology/P19-1225/) |
