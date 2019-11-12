@@ -26,7 +26,7 @@
 | 2019 | Revealing the Importance of Semantic Retrieval for Machine Reading at Scale |  | HotpotQA, FEVER |  | [paper](https://arxiv.org/pdf/1909.08041.pdf), [code](https://github.com/easonnie/semanticRetrievalMRS) |
 | 2019 | Dynamically Fused Graph Network for Multi-hop Reasoning | Dynamically Fused Graph Network (DFGN) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1617.pdf), [code](https://github.com/woshiyyya/DFGN-pytorch) |
 | 2019 | Answering Complex Open-domain Questions Through Iterative Query Generation | GOLDEN (Gold Entity) Retriever | HotpotQA |  | [paper](https://arxiv.org/pdf/1910.07000.pdf), [code](https://github.com/qipeng/golden-retriever) |
-| 2019 | Multi-hop Reading Comprehension via Deep Reinforcement Learning based Document Traversal |  | |  | [paper](https://arxiv.org/pdf/1905.09438v1.pdf) |
+| 2019 | Multi-hop Reading Comprehension via Deep Reinforcement Learning based Document Traversal |  | QAngaroo |  | [paper](https://arxiv.org/pdf/1905.09438v1.pdf) |
 | 2019 | Compositional Questions Do Not Necessitate Multi-hop Reasoning |  | | Evaluation | [paper](https://www.aclweb.org/anthology/P19-1416.pdf) |
 | 2019 | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents |  |  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
 
