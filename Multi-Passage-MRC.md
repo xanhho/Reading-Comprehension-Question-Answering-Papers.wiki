@@ -30,6 +30,8 @@
 | 2019 | Compositional Questions Do Not Necessitate Multi-hop Reasoning |  | HotpotQA | Evaluation | [paper](https://www.aclweb.org/anthology/P19-1416.pdf), [code](https://github.com/shmsw25/single-hop-rc) |
 | 2019 | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents | SAE | HotpotQA  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
 | 2019 | Question Answering by Reasoning Across Documentswith Graph Convolutional Networks | | WikiHop  |  | [paper](https://www.aclweb.org/anthology/N19-1240.pdf) |
+| 2019 | COARSE-GRAIN FINE-GRAIN COATTENTION NETWORK FOR MULTI-EVIDENCE QUESTION ANSWERING | | WikiHop  |  | [paper](https://arxiv.org/pdf/1901.00603.pdf) |
+
 
 #### Analysis Multi-Passage datasets:
 - Jifan Chen and Greg Durrett, [Understanding Dataset Design Choices for Multi-hop Reasoning](https://arxiv.org/pdf/1904.12106.pdf), NAACL 2019.
