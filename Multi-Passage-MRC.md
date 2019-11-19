@@ -13,7 +13,8 @@
 | Year | Title | Model| Datasets | Focus/Misc| Paper, Source Code |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2019 (Nov 9) | Hierarchical Graph Network for Multi-hop Question Answering |  | HotpotQA |  | [paper](https://arxiv.org/pdf/1911.03631.pdf) |
-| 2019 (Oct 7) | Multi-hop Question Answering via Reasoning Chains |  | HotpotQA, WikiHop |  | [paper] (https://arxiv.org/pdf/1910.02610.pdf)|
+| 2019 (Oct 7) | Multi-hop Question Answering via Reasoning Chains |  | HotpotQA, WikiHop |  | 
+[paper](https://arxiv.org/pdf/1910.02610.pdf)|
 | 2019 | Token-level Dynamic Self-Attention Network for Multi-Passage Reading Comprehension | Dynamic Self-attention Network | SearchQA, Quasar-T, WikiHop |  | [paper](https://www.aclweb.org/anthology/P19-1218/) |
 | 2019 | Retrieve, Read, Rerank: Towards End-to-End Multi-Document Reading Comprehension | RE^3QA | TriviaQA, SQuAD |  | [paper](https://www.aclweb.org/anthology/P19-1221/), [code](https://github.com/huminghao16/RE3QA) |
 | 2019 | Cognitive Graph for Multi-Hop Reading Comprehension at Scale | CogQA (BERT + graph neural network) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1259/), [code](https://github.com/THUDM/CogQA)|
