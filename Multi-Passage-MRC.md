@@ -27,7 +27,6 @@
 | 2019 | Dynamically Fused Graph Network for Multi-hop Reasoning | Dynamically Fused Graph Network (DFGN) | HotpotQA |  | [paper](https://www.aclweb.org/anthology/P19-1617.pdf), [code](https://github.com/woshiyyya/DFGN-pytorch) |
 | 2019 | Answering Complex Open-domain Questions Through Iterative Query Generation | GOLDEN (Gold Entity) Retriever | HotpotQA |  | [paper](https://arxiv.org/pdf/1910.07000.pdf), [code](https://github.com/qipeng/golden-retriever) |
 | 2019 | Multi-hop Reading Comprehension via Deep Reinforcement Learning based Document Traversal |  | QAngaroo |  | [paper](https://arxiv.org/pdf/1905.09438v1.pdf) |
-| 2019 | Compositional Questions Do Not Necessitate Multi-hop Reasoning |  | HotpotQA | Evaluation | [paper](https://www.aclweb.org/anthology/P19-1416.pdf), [code](https://github.com/shmsw25/single-hop-rc) |
 | 2019 | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents | SAE | HotpotQA  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
 | 2019 | Question Answering by Reasoning Across Documentswith Graph Convolutional Networks | | WikiHop  |  | [paper](https://www.aclweb.org/anthology/N19-1240.pdf) |
 | 2019 | COARSE-GRAIN FINE-GRAIN COATTENTION NETWORK FOR MULTI-EVIDENCE QUESTION ANSWERING | | WikiHop  |  | [paper](https://arxiv.org/pdf/1901.00603.pdf) |
@@ -36,7 +35,9 @@
 
 
 #### Analysis Multi-Passage datasets:
-- Jifan Chen and Greg Durrett, [Understanding Dataset Design Choices for Multi-hop Reasoning](https://arxiv.org/pdf/1904.12106.pdf), NAACL 2019.
+- Jifan Chen and Greg Durrett, Understanding Dataset Design Choices for Multi-hop Reasoning, NAACL 2019, [paper](https://arxiv.org/pdf/1904.12106.pdf).
+- Sewon Min, Eric Wallace, et al., Compositional Questions Do Not Necessitate Multi-hop Reasoning, ACL 2019, [paper](https://www.aclweb.org/anthology/P19-1416.pdf), [code](https://github.com/shmsw25/single-hop-rc).
+
 
 
 
