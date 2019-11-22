@@ -14,6 +14,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2019 (Nov 9) | Hierarchical Graph Network for Multi-hop Question Answering |  | HotpotQA |  | [paper](https://arxiv.org/pdf/1911.03631.pdf) |
 | 2019 (Nov 4) | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents | SAE | HotpotQA  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
+| 2019 (Oct 30) | Self-Assembling Modular Networks for Interpretable Multi-Hop Reasoning |  | HotpotQA |  | [paper](https://www.aclweb.org/anthology/D19-1455.pdf) |
 | 2019 (Oct 15) | Answering Complex Open-domain Questions Through Iterative Query Generation | GOLDEN (Gold Entity) Retriever | HotpotQA |  | [paper](https://arxiv.org/pdf/1910.07000.pdf), [code](https://github.com/qipeng/golden-retriever) |
 | 2019 (Oct 7) | Multi-hop Question Answering via Reasoning Chains |  | HotpotQA, WikiHop |  | [paper](https://arxiv.org/pdf/1910.02610.pdf)|
 | 2019 (Sep 17) | Revealing the Importance of Semantic Retrieval for Machine Reading at Scale |  | HotpotQA, FEVER |  | [paper](https://arxiv.org/pdf/1909.08041.pdf), [code](https://github.com/easonnie/semanticRetrievalMRS) |
