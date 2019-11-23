@@ -2,11 +2,11 @@
 
 ####  Multi-passage datasets:
  * ComplexWebQuestions (CWebQ) - 2018 ([paper](https://www.aclweb.org/anthology/N18-1059.pdf))
- * QAngaroo - 2018
+ * QAngaroo - 2018 ([paper](https://transacl.org/ojs/index.php/tacl/article/viewFile/1325/299))
    * WikiHop
    * MedHop
- * HotpotQA - 2018
- * RC-QED - 2019
+ * HotpotQA - 2018 ([paper](https://arxiv.org/pdf/1809.09600.pdf))
+ * RC-QED - 2019 ([paper](https://arxiv.org/pdf/1910.04601.pdf))
 
 
 #### List of models/papers
