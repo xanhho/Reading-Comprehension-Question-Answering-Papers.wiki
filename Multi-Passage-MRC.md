@@ -1,7 +1,7 @@
 ### Models - Multi-Passage Machine Reading Comprehension
 
 ####  Multi-passage datasets:
- * ComplexWebQuestions (CWebQ) - 2018
+ * ComplexWebQuestions (CWebQ) - 2018 ([paper](https://www.aclweb.org/anthology/N18-1059.pdf))
  * QAngaroo - 2018
    * WikiHop
    * MedHop
