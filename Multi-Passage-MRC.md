@@ -30,6 +30,7 @@
 | 2019 (May 29) | Answering while Summarizing: Multi-task Learning for Multi-hop QA with Evidence Extraction | Query Focused Extractor | HotpotQA, FEVER |  | [paper](https://www.aclweb.org/anthology/P19-1225/) |
 | 2019 (May 23)| Multi-hop Reading Comprehension via Deep Reinforcement Learning based Document Traversal |  | QAngaroo |  | [paper](https://arxiv.org/pdf/1905.09438v1.pdf) |
 | 2019 (May 13) | Coarse-Grain Fine-Grain Coattention Network For Multi-Evidence Question Answering | | WikiHop  |  | [paper](https://arxiv.org/pdf/1901.00603.pdf) |
+| 2019 (Apr 10) | BAG: Bi-directional Attention Entity Graph Convolutional Network for Multi-hop Reasoning Question Answering | | WikiHop  |  | [paper](https://www.aclweb.org/anthology/N19-1032/) |
 | 2019 (Apr 7) | Question Answering by Reasoning Across Documents with Graph Convolutional Networks | | WikiHop  |  | [paper](https://www.aclweb.org/anthology/N19-1240.pdf) |
 | 2018 (Sep 6) | Exploring Graph-structured Passage Representation for Multi-hop Reading Comprehension with Graph Neural Networks |  | WikiHop + CWebQ |  | [paper](https://arxiv.org/pdf/1809.02040v1.pdf) |
 | 2018 (Apr 16) | Neural Models for Reasoning over Multiple Mentions using Coreference | Coref-GRU |  |  | [paper](https://www.aclweb.org/anthology/N18-2007.pdf) |
