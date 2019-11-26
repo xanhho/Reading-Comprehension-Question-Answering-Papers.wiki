@@ -12,6 +12,7 @@
 #### List of models/papers
 | Year | Title | Model| Datasets | Focus/Misc| Paper, Source Code |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 2019 (Nov 24) | Learning To Retrieve Reasoning Paths Over Wikipedia Graph For Question Answering |  | HotpotQA |  | [paper](https://arxiv.org/pdf/1911.10470.pdf) |
 | 2019 (Nov 9) | Hierarchical Graph Network for Multi-hop Question Answering |  | HotpotQA |  | [paper](https://arxiv.org/pdf/1911.03631.pdf) |
 | 2019 (Nov 4) | Select, Answer and Explain: Interpretable Multi-hop Reading Comprehension over Multiple Documents | SAE | HotpotQA  |  | [paper](https://arxiv.org/pdf/1911.00484v2.pdf) |
 | 2019 (Oct 30) | Self-Assembling Modular Networks for Interpretable Multi-Hop Reasoning |  | HotpotQA |  | [paper](https://www.aclweb.org/anthology/D19-1455.pdf) |
