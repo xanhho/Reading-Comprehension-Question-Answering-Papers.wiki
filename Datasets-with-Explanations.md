@@ -12,4 +12,6 @@
 
 | Year | Dataset | Task | Size | Source | Web/Paper | Answer type                                                                  | Explanation type | Similar datasets |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|2019| RC-QED | RC | 12k | Wikipedia |[web](https://naoya-i.github.io/rc-qed/), [paper](https://arxiv.org/pdf/1910.04601.pdf)| Multiple choice  | Justification and Introspective | HotpotQA |
+|2018| HotpotQA | RC | 113k | Wikipedia |[web](https://hotpotqa.github.io/), [paper](https://arxiv.org/pdf/1809.09600.pdf)| Span extraction | Justification | |
 | 2016 | Science exam QA | QA | 363 |  | [paper](https://www.aclweb.org/anthology/C16-1278.pdf) | Multiple choice | Introspective | |
