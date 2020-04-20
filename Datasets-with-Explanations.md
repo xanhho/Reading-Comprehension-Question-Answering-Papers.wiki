@@ -10,6 +10,6 @@
   * Span extraction
   * Free answering
 
-| Year | Dataset | Task | Size | Source | Web/Paper | Answer type                                                                  | Misc | Similar datasets |
+| Year | Dataset | Task | Size | Source | Web/Paper | Answer type                                                                  | Explanation type | Similar datasets |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 2016 | Science exam QA | QA | 363 |  | [paper](https://www.aclweb.org/anthology/C16-1278.pdf) | Multiple choice |  | |
+| 2016 | Science exam QA | QA | 363 |  | [paper](https://www.aclweb.org/anthology/C16-1278.pdf) | Multiple choice | Introspective | |
