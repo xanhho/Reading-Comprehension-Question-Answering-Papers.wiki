@@ -2,6 +2,7 @@
 
 ### List of Datasets:
 
-| Year | Dataset | #hops | Size | Source | Web/Paper | Answer type                                                                  | Note | Similar datasets |
+| Year | Dataset | #hops | Size | Source | Web/Paper | Query                                                                  | Note | Similar datasets |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|2015| QALD-5 | single-hop | 468 | DBpedia |[paper](http://ceur-ws.org/Vol-1391/173-CR.pdf)| SPARQL queries   |  | |
 |2013| FREE917 | single-hop | 917 | Freebase |[paper](https://www.aclweb.org/anthology/P13-1042.pdf)|   |  | |
