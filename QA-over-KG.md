@@ -1,7 +1,11 @@
 ## QA over KG
 
-### List of Datasets:
+#### List of Logical Forms:
+* Lambda calculus
+* Lambda DCS
+* SPARQL
 
+#### Notes:
 * Hybrid: Use both structured and unstructured data
 
 | Year | Dataset | #hops | Size | Source | Web/Paper | Query                                                                  | Note | Created by |
