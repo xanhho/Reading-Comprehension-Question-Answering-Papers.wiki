@@ -14,7 +14,6 @@
 
 | Year | Dataset | #hops | Size | Source | Web/Paper | Query                                    | Data Infor                              | Note | Created by |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
 |2019| LC-QuAD 2.0 | multi | 30,000 | DBpedia + Wikidata|[paper](http://jens-lehmann.org/files/2019/iswc_lcquad2.pdf)| SPARQL  | Question + Query + template |  | crowdsourcing | 
 |2018| ComplexWebQuestions | multi | 34,689 | WebQuestionsSP |[web](https://www.tau-nlp.org/compwebq), [paper](https://www.aclweb.org/anthology/N18-1059.pdf)| SPARQL | Question + Query + Ans | Hybrid | ATM
 |2017| LC-QuAD | multi | 5,000 | DBpedia |[paper](http://jens-lehmann.org/files/2017/iswc_lcquad.pdf)| SPARQL  | Question + Query + Inter_Q |  | crowdsourcing | 
