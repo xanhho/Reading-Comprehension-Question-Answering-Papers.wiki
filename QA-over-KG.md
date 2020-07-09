@@ -20,9 +20,7 @@
 |2017| LC-QuAD | multi | 5,000 | DBpedia |[paper](http://jens-lehmann.org/files/2017/iswc_lcquad.pdf)| SPARQL  | Question + Query + Inter_Q |  | crowdsourcing | 
 |2017| ComplexQuestions | multi | 150 | Freebase |[paper](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p1191.pdf)|   |  | Use for testing | human annotators | 
 |2016| WEBQUESTIONSSP | single | 4,737 | Freebase |[paper](https://www.aclweb.org/anthology/P16-2033.pdf)| SPARQL  | Question + Query + URL |  | manual |
-
 |2015| SimpleQuestions | single | 108,442 | Freebase |[paper](https://arxiv.org/pdf/1506.02075.pdf)|   | Question + Triple |  | human annotators |
-
 |2015| QALD-5 | single | 468 | DBpedia |[paper](http://ceur-ws.org/Vol-1391/173-CR.pdf)| SPARQL   | Question + Query + Ans | Multilingual, Hybrid | manual |
 |2013| WEBQUESTIONS | single | 5,810 | Freebase |[paper](https://www.aclweb.org/anthology/D13-1160.pdf)| list of descriptions  | Question + query + URL | query is text | ATM |
 |2013| FREE917 | single | 917 | Freebase |[paper](https://www.aclweb.org/anthology/P13-1042.pdf)| Lambda calculus  | Question + Query | | 2 native speakers|
