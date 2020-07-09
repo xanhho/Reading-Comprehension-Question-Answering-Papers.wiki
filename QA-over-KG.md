@@ -4,7 +4,7 @@
 
 * Hybrid: Use both structured and unstructured data
 
-| Year | Dataset | #hops | Size | Source | Web/Paper | Query                                                                  | Note | Similar datasets |
+| Year | Dataset | #hops | Size | Source | Web/Paper | Query                                                                  | Note | Created by |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 |2017| ComplexQuestions | multi-hop | 150 | |[paper](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p1191.pdf)|   |  | |
 |2015| QALD-5 | single-hop | 468 | DBpedia |[paper](http://ceur-ws.org/Vol-1391/173-CR.pdf)| SPARQL queries   | Multilingual, Hybrid | |
