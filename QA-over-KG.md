@@ -8,10 +8,12 @@
 #### Notes:
 * Hybrid: Use both structured and unstructured data
 * ATM: Amazon Mechanical Turk
+* Single: single-hop/simple question
+* Multi: multi-hop/complex/compositional question
 
 | Year | Dataset | #hops | Size | Source | Web/Paper | Query                                    | Data Infor                              | Note | Created by |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|2017| ComplexQuestions | multi-hop | 150 | |[paper](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p1191.pdf)|   |  | | | 
-|2015| QALD-5 | single-hop | 468 | DBpedia |[paper](http://ceur-ws.org/Vol-1391/173-CR.pdf)| SPARQL   | Question + Query + Answer | Multilingual, Hybrid | manually |
-|2013| WEBQUESTIONS | single-hop | 5,810 | Freebase |[paper](https://www.aclweb.org/anthology/D13-1160.pdf)| list of descriptions  | Question + query + URL | query is text | ATM |
-|2013| FREE917 | single-hop | 917 | Freebase |[paper](https://www.aclweb.org/anthology/P13-1042.pdf)| Lambda calculus  | Question + Query | | 2 native speakers|
+|2017| ComplexQuestions | multi | 150 | |[paper](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p1191.pdf)|   |  | Use for testing | | 
+|2015| QALD-5 | single | 468 | DBpedia |[paper](http://ceur-ws.org/Vol-1391/173-CR.pdf)| SPARQL   | Question + Query + Answer | Multilingual, Hybrid | manually |
+|2013| WEBQUESTIONS | single | 5,810 | Freebase |[paper](https://www.aclweb.org/anthology/D13-1160.pdf)| list of descriptions  | Question + query + URL | query is text | ATM |
+|2013| FREE917 | single | 917 | Freebase |[paper](https://www.aclweb.org/anthology/P13-1042.pdf)| Lambda calculus  | Question + Query | | 2 native speakers|
