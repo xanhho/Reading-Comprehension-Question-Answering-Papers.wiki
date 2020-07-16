@@ -15,6 +15,7 @@
 
 | Year | Dataset | #hops | Size | Source | Web/Paper | Query                                    | Data Infor                              | Note | Created by |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|2020| KQA Pro | multi | 120,000 | | [paper](https://arxiv.org/pdf/2007.03875.pdf)|  |  |  | | 
 |2019| LC-QuAD 2.0 | multi | 30,000 | DBpedia + Wikidata|[paper](http://jens-lehmann.org/files/2019/iswc_lcquad2.pdf)| SPARQL  | Question + Query + template |  | crowdsourcing | 
 |2018| ComplexWebQuestions | multi | 34,689 | WebQuestionsSP |[web](https://www.tau-nlp.org/compwebq), [paper](https://www.aclweb.org/anthology/N18-1059.pdf)| SPARQL | Question + Query + Ans | Hybrid | ATM
 |2018| CSQA | multi | 1.6M | |[web](https://amritasaha1812.github.io/CSQA/), [paper](https://arxiv.org/pdf/1801.10314.pdf)|  |  |  | | 
