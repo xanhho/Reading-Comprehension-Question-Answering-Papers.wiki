@@ -8,7 +8,7 @@
  * HotpotQA - 2018 ([paper](https://arxiv.org/pdf/1809.09600.pdf))
  * RC-QED - 2019 ([paper](https://arxiv.org/pdf/1910.04601.pdf))
  * HybridQA - 2020 ([paper](https://arxiv.org/pdf/2004.07347.pdf))
-
+ * 2WikiMultiHopQA - 2020 ([paper](https://www.aclweb.org/anthology/2020.coling-main.580.pdf))
 
 #### List of models/papers
 | Year | Title | Model| Datasets | Focus/Misc| Paper, Source Code |
